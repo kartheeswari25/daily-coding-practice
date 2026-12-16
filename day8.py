@@ -1,0 +1,11 @@
+import random
+import string
+letters = string.ascii_letters
+numbers = string.digits
+symbols = "!@#$%&*"
+all_characters = letters + numbers + symbols
+lenght = int(input("Enter password length: "))
+password = ""
+for i in range(length):
+  password += random.choice(all_characters)
+  print("Your generated password is:", password)
